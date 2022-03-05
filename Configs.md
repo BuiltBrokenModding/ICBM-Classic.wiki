@@ -18,3 +18,51 @@ Used by developers and admins to toggle settings in game.
 | debug_explosives | Debug Explosives | Enables console output for explosive state and logic |
 | debug_missile_launches | Debug Missile Launches| Enables console output for missile launchers |
 | debug_missile_tracker | Debug Missile Tracker | Enables console output for missile tracking system|
+
+# EMP - `icbmclassic/emp`
+
+Configuration for EMP explosive
+
+TODO add config list
+
+# IC2 - `icbmclassic/mods/ic2`
+
+Configurations for intergration with IC2
+
+TODO add config list
+
+# Items - `icbmclassic/item`
+
+Configurations for extra items used purely for crafting
+
+TODO add config list
+
+# Launcher - `icbmclassic/launcher`
+
+Configurations for launcher blocks
+
+TODO add config list
+
+# Main - `icbmclassic/main`
+
+Primary configs that are not easily placed in sub config files
+
+| Config | Name | Use |
+| --- | --- | --- |
+| use_energy | Require Power | Set to true to use power for machines, false to disable power usage |
+| handheld_launcher_tier_Limit | Handheld tier limit | Max tier of explosive the handheld rocker launcher can fire. Creative bypasses this limit and is only enforced for survival players. |
+
+# Missile - `icbmclassic/missile`
+
+| Config | Name | Use |
+| --- | --- | --- |
+| speed | Speed | Horizontal movement speed limit, don't change unless you known what you are doing |
+| nuclear_cluster_size | | Unused |
+| cluster_size | | Unused |
+| simulation_start_height | Simulation Height | Hight `Y` axis to move missiles from in world to out of world to allow simulating flight without loading chunks. Increase this for mods that change the max `Y` level or to fix problems with space mods. |
+
+# Template - `path`
+
+| Config | Name | Use |
+| --- | --- | --- |
+| | | |
