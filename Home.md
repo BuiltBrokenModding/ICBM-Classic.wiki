@@ -2,7 +2,7 @@ Welcome to the ICBM-Classic wiki!
 
 ## Content
 
-* Launchers
-* Missiles
-* Grenades
-* Bomb Carts
+* [Launchers](Launchers)
+* [Missiles](Missiles)
+* [Grenades](Grenades)
+* [Bomb Carts](BombCarts)
