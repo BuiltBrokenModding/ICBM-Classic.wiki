@@ -1,6 +1,6 @@
 # General
 
-Missiles are the main content of ICBM and act as ammo for [launchers](#launchers).
+Missiles are the main content of ICBM and act as ammo for [launchers](launchers.md).
 
 # Tier 1
 
