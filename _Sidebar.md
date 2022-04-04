@@ -1,7 +1,7 @@
 <ul>
   <li>Blasts
     <ul>
-      <li>IDS</li>
+      <li>[IDs](/blasts/ids.md)</li>
     </ul>
 </li>
 </ul>
