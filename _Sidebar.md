@@ -1,7 +1,3 @@
-<ul>
-  <li>Blasts
-    <ul>
-      <li>[IDs](Blast_IDs)</li>
-    </ul>
-</li>
-</ul>
+# Blasts
+
+* [Blast Ids](Blast_IDs)
