@@ -4,11 +4,29 @@ Launchers includes a few different types (Launcher)[#Launcher], (Handheld)[#Hand
 
 # Launcher
 
-## UI
+## Launcher Screen UI
 
-### Height
+`TODO insert picture of UI`
 
-As of 4.3.X this is the distance from the target to ignite the explosive. In theory if the missile is coming strait down the value can be thought of as height(Y axis). However, to simply logic it will calculate flat distance to target x-z plane. Then will do a rough distance check if inside flat distance. Meaning the value is arc distance for short distance attacks.
+### Detonation Height
+
+As of 4.3.X this is the distance from the target to ignite the explosive. In theory if the missile is coming strait down the value can be thought of as height(Y axis). Shorter ranges this will be arc distance from target.
+
+Calculation works by running x-z plane flat distance to target. Then a distance check to target if flat distance is close enough. This does mean larger values will result in unexpected behavior if thought as perfect arc or height distance.
+
+`TODO insert diagram showing the above calculation`
+
+### Lock Height
+
+Distance to wait after firing the missile before starting flight arc/path.
+
+### Frequency
+
+Numeric value used to encode laser and remote trigger systems. This can be shared between machines and is not unique per player.
+
+### X, Y, Z
+
+World position/coordinates. Can use F3 or mini-maps mods to manually get position data or radar gun to transfer into the device.
 
 ## Components
 
