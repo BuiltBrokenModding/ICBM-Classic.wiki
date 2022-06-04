@@ -28,6 +28,14 @@ Numeric value used to encode laser and remote trigger systems. This can be share
 
 World position/coordinates. Can use F3 or mini-maps mods to manually get position data or radar gun to transfer into the device.
 
+## Inaccuracy
+
+Inaccuracy is based on tier of support frame. By default this is 30 meters without a support, 15 meters for tier 1, 7 meters for tier 2, and 1 meter for tier 3.
+
+Calculation works as a normal distribution. So missiles are more likely to hit near the center than near the edge.
+
+    Hit Offset = (inaccuracy * random(0.0, 1.0f)) * randomYawAngle(0.0, 360.0f);
+
 ## Components
 
 Launcher is comprised of 3 different components; screen, base, and frame. In order to launch a missile at minimal the base and screen need to be setup. To improve accuracy the frame can be included.
