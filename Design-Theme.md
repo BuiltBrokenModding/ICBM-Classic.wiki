@@ -1,10 +1,20 @@
 # About
 
-This document aims to act as a driving motiation and theme for mod development. It is a living document so will update often as DarkGuardsman works through the design concepts. Most of this is being recalled from memory as it is needed.
+This document aims to act as a driving motivation and theme for mod development. It is a living document so will update often as DarkGuardsman works through the design concepts. Most of this is being recalled from memory as it is needed.
 
 ## Main theme
 
-ICBM-Classic is designed to be an arcade like PvP experience for smaller servers. This means content is setup to be less realistic, more exaggerated, and geared towards faster gameplay.
+ICBM-Classic is designed to be an arcade like PvP experience for smaller servers. This means content is setup to be less realistic, more exaggerated, and geared towards faster gameplay. 
+
+Content will still try to fit into minecraft's eco system and take on some realistic aspects. As these can encourage strong gameplay concepts and provide for a better experience. 
+
+An example of this is making the results of an explosive realistic. While at the same time exaggerating the size of the blast based on the size of the missile. Then gearing the recipes so that the player can get this blast early in the game. In other words, realistic results in an unrealistic package creating an exaggerated mechanic that is quick to access.
+
+Other examples in the future might be to change the recipe chain. Moving from crafting grid to in world crafting of missile bodies. Then having the player install the warhead similar to how ICBM 2 worked. This would shift the gameplay to be more realistic. While also creating a more detailed experience for the player to enjoy. Such that the player can see the missile visually being created.
+
+## Secondary Themes
+
+Even though the main theme will be PvP BBM's themes should also be considered. The main one being creativity of the player over all other aspects. Such that the player is encouraged to explore, think, and try new ideas to gain creative results. What we want to avoid is a linear gameplay with one path to follow and one set of results. As this creates stagnation and will result in the player finding minimal enjoyment in the content.
 
 ## Driving themes:
 
