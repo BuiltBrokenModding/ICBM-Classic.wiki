@@ -1,6 +1,6 @@
 # General
 
-Launchers are devices that allow firing missiles with target data.
+Launchers are devices that allow firing missiles with target data. Some launchers support the ability to connect to launcher networks. Allowing several launchers to fire at the same target using a firing solution. Generally given by a launcher controller.
 
 | Launcher | Type | Usage |
 | - | - | - |
