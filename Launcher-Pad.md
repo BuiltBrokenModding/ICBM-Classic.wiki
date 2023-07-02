@@ -6,6 +6,8 @@ Launcher pad is a single block providing a place to load and fire missiles. On i
 
 Launchers can be placed on all 6 sides of a block as of v5.4.x. Allowing missiles be fired in different direction to better meeting base designs. Though this does come with considerations. Such as needing to account for turn angle of the missile. As well differences in flight time.
 
+Launcher will rotate to match the face of the block it was placed onto. So if you click the north face it will place facing north. After placement there is no way to rotate the launcher.
+
 ## Flight Logic
 
 By default launchers will encode the missile with the following flight logic patterns:
