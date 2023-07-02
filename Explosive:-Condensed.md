@@ -21,7 +21,14 @@ Images generated using [ICBM-Classic Calculator Project](https://github.com/Dark
 
 At sizes above 6 the logic will start to fail little by little. Resulting in blocks being missed and horrible performance. This is due to how the raytracing logic works. So it is suggested to avoid increasing the scale. Instead it is recommended to introduce a new explosive using a better algorithm. Such as our box wall raytracer or shell pathfinder. Both are able to scale at higher sizes though can see sharp increases in memory usage. With their only limit being volume of integer max. Purely due to the data structures being used to retain positional data during calculations.
 
-Examples of large sizes using TNT blast
+Examples of large sizes using TNT blast. As follows scale 8, scale 10, scale 20
+
+
+
+<img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/20426b71-8a2f-47be-986e-5b230fa9cfa9" width="400" /><img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/fb214752-96b9-474b-a22a-888f7290a134" width="400" />
+
+<img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/35da8ece-4230-47c6-a306-f5ed64a276de" width="800" />
+
 
 ## Configs
 
