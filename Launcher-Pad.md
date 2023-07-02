@@ -53,6 +53,14 @@ Time in ticks, 20 ticks a second, to add to targeting data before firing. This i
 
 Launcher will go through a series of checks to verify sanity of firing mission. This will include things like checking the missile, missile type, fuel, power, and range both min & max. See status codes section for a list of possible checks run and outputs they will give.
 
+### Min Range
+
+Launchers check minimal range to keep the launcher from targeting itself. This is done using [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) with a double precision range of 10 meters (blocks). Any target under this range will be prevented from firing. Range is calculated from the center of the block.
+
+### Max Range
+
+Works the same as min range check. Only checks that the target is under a max range of 10km. This can be adjusted in the configs to allow longer distance targeting by launchers.
+
 ## Status Codes
 
 Following is a list of checks that you might see:
