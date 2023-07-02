@@ -15,7 +15,9 @@ Runs a slighly modified version of vanilla's star-pattern raytrace. Using 16 tra
 
 <img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/c3ad798c-0253-4120-b39a-870387a971d1" width="400" /><img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/ac20aa0b-dce5-466b-b41e-55f52bce1d16" width="400" />
 
-Images generated using [ICBM-Classic Calculator Project](https://github.com/DarkGuardsman/ICBM-Mod-Calculator) which simulates explosive effect in a 2D pattern. Allowing for visualization of what the logic does independent from the game engine.
+Images generated using [ICBM-Classic Calculator Project](https://github.com/DarkGuardsman/ICBM-Mod-Calculator) which simulates explosive effect in a 2D pattern. Allowing for visualization of what the logic does independent from the game engine. The images show the block grid it would effect. As well a heat map of raytrace hits. With the raytraces drawn as line segments to easily see functionality. 
+
+TODO for self: show energy calculations and visually scale each image :)
 
 ### Large sizes
 
