@@ -2,10 +2,10 @@
 
 Missiles are the main content of ICBM and act as ammo for [launchers](Launchers).
 
-# Tier 1
+## Explosive Missiles
 
-- TODO list missile in table and short descriptions... link to sub pages
+Original missile type, featuring tiers matching each explosive type.
 
-# Tier 2
+## S.A.M. Missiles
 
-# Tier 3
+Version of the missile designed with the purpose to hunt and destroy other missiles.
