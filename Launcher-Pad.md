@@ -49,6 +49,30 @@ There will always be a minimal lock distance for launchers facing up. Which is c
 
 Time in ticks, 20 ticks a second, to add to targeting data before firing. This is not a constant and will increase if firing data included an additional delay. Server performance can impact number of ticks per second. So keep in mind the TPS of a server or local game.
 
+## Firing checks
+
+Launcher will go through a series of checks to verify sanity of firing mission. This will include things like checking the missile, missile type, fuel, power, and range both min & max. See status codes section for a list of possible checks run and outputs they will give.
+
+## Status Codes
+
+Following is a list of checks that you might see:
+
+| Code | Type | English Translation | Explanation |
+| ---- | ---- | ------------------- | ----------- |
+| error.power | Error | | Minimal power check failed, likely not enough to run the machine or power the missile. Most missiles use power as fuel |
+| error.missile.empty | Error | | Launcher detected an empty inventory slot where it expected a missile item to be inserted |
+| error.missile.invalid | Error | | Launcher detected an invalid inventory slot contents. Usually means the item isn't a missile or is missing code implementation to function with the given launcher. Not all items support the launcher and not all mods with missiles will work. |
+| firing.delayed | Status | | Notes that the missile currently has a configured delay before it will launch. Usually outputs the ticks left in the user message |
+| error.target.null | Error | | Launcher is missing targeting data or the targeting data lacks world positional data |
+| error.range.min | Error | | Target is too close to the launcher |
+| error.range.max | Error | | Target is too far for the given missile type |
+| error.spawning | Error | | Failed to spawn the missile into the game world. Usually means an event blocked the entity creation process |
+| launched | Status | | Missile was fired or soon will be fired by the launcher |
+| ready | Status | | Launcher has completed pre-flight checks and considers the launcher ready to fire. Doesn't mean it will... only that it can. |
+| canceled | Status | | Missile was prevented from being fired due to an event or other interaction unrelated to the launcher |
+
+As a note error codes are controlled per launcher. Meaning each launcher can have different codes regardless of missiles used. There is some attempt to recycle codes between launchers to better support mod compatibility. Such as with the Computer Craft addon.
+
 ## Inaccuracy
 
 Inaccuracy is distance and number of missiles launcher in a fire solution. This doesn't need calculated by hand as it shows in the launcher screen. In general firing fewer missiles and short distances ensures best hit on target. Even then distance itself is the lowest impact on inaccuracy. With default max being 10m at 10km. Launchers on the other hand add 1m of inaccuracy for each one added to a firing solution. 
