@@ -6,6 +6,8 @@ On impact generates fire tiles within a set range.
 
 Loops xyz based on blast size. Any air tiles it finds it will place a fire tile. Placement is randomized with a decreased chance at higher distances from center.
 
+Has the ability to replace blocks and melt ice.
+
 ## Configs
 
 | Name | Default | Purpose |
