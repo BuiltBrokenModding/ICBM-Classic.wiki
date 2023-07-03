@@ -22,6 +22,10 @@ A TNT style explosive that is slightly more effective and triggers instantly. By
 
 ## Logic (Blast TNT)
 
+Short version: Its the same as vanilla TNT with slight changes
+
+<details><summary>Long Version</summary>
+
 Runs a slighly modified version of vanilla's star-pattern raytrace. Using 16 traces per axis allowing for great coverage at smaller scales. However, horrible performance and coverage at larger scales. Only changes to this logic are small and mostly to give better customization. At the end of the day it is TNT logic.
 
 `star-pattern raytrace` -> custom name given to the way the raytrace gives a spiked ball star shape at larger sizes.
@@ -44,6 +48,8 @@ Examples of large sizes using TNT blast. As follows scale 8, scale 10, scale 20
 <img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/20426b71-8a2f-47be-986e-5b230fa9cfa9" width="400" /><img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/fb214752-96b9-474b-a22a-888f7290a134" width="400" />
 
 <img src="https://github.com/BuiltBrokenModding/ICBM-Classic/assets/1477330/35da8ece-4230-47c6-a306-f5ed64a276de" width="800" />
+</details>
+
 </details>
 
 ## Configs
