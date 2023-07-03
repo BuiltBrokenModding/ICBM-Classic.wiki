@@ -3,7 +3,6 @@
 A TNT style explosive that is slightly more effective and triggers instantly. By default has an explosion scale of 6 vs vanilla TNT with 4.
 
 <details><summary>Vanilla TNT Scales</summary>
-<pre>
 
 | Entity | Scale |
 | - | - |
@@ -19,7 +18,6 @@ A TNT style explosive that is slightly more effective and triggers instantly. By
 | Dragon Summon | 6 |
 | Wither | 7 |
 
-</pre>
 </details>
 
 ## Logic (Blast TNT)
