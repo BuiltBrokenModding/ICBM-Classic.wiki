@@ -2,7 +2,7 @@
 
 * [Blast Ids](Blast_IDs)
 * [Condensed](Explosive-Condensed)
-* [Shrapnel](Explosive-Shrapnel]
+* [Shrapnel](Explosive-Shrapnel)
 
 # Content
 
