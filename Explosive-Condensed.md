@@ -4,6 +4,7 @@ A TNT style explosive that is slightly more effective and triggers instantly. By
 
 <details><summary>Vanilla TNT Scales</summary>
 <pre>
+
 | Entity | Scale |
 | - | - |
 | Wither Skull | 1 |
@@ -17,6 +18,7 @@ A TNT style explosive that is slightly more effective and triggers instantly. By
 | Dragon Pillar Summon | 5 |
 | Dragon Summon | 6 |
 | Wither | 7 |
+
 </pre>
 </details>
 
