@@ -3,6 +3,7 @@
 * [Blast Ids](Blast_IDs)
 * [Condensed](Explosive-Condensed)
 * [Shrapnel](Explosive-Shrapnel)
+* [Incendiary](Explosive-Incendiary)
 
 # Content
 
