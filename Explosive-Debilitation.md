@@ -1,6 +1,6 @@
 # Debilitation
 
-White Gas cloud that inflicts various negative effects on the player. Specifically poison, mining fatigue, and slowness II.
+White Gas cloud that inflicts various negative effects on the player. Specifically [poison I](https://minecraft.fandom.com/wiki/Poison), [mining fatigue I](https://minecraft.fandom.com/wiki/Mining_Fatigue), and [slowness II](https://minecraft.fandom.com/wiki/Slowness).
 
 Potion effects do not stack but duration will be refilled while in the cloud.
 
