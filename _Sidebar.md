@@ -5,6 +5,7 @@
 * [Incendiary](Explosive-Incendiary)
 * [Debilitation](Explosive-Debilitation)
 * [Chemical](Explosive-Chemical)
+* [Anvil](Explosive-Anvil)
 
 # Content
 
