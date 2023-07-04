@@ -1,6 +1,5 @@
-# Blasts
+# Explosives
 
-* [Blast Ids](Blast_IDs)
 * [Condensed](Explosive-Condensed)
 * [Shrapnel](Explosive-Shrapnel)
 * [Incendiary](Explosive-Incendiary)
@@ -13,6 +12,10 @@
 * [Grenades](Grenades)
 * [Launchers](Launchers)
 * [Missiles](Missiles)
+
+# Blasts
+
+* [Ids](Blast_IDs)
 
 # Other
 
