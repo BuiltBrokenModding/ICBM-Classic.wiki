@@ -4,6 +4,8 @@
 * [Condensed](Explosive-Condensed)
 * [Shrapnel](Explosive-Shrapnel)
 * [Incendiary](Explosive-Incendiary)
+* [Debilitation](Explosive-Debilitation)
+* [Chemical](Explosive-Chemical)
 
 # Content
 
