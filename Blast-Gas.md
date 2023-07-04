@@ -1,6 +1,6 @@
 # Blast: Gas Cloud
 
-Base for any explosive that generates a cloud. This includes debilitation, chemical, contagious, and colorful.
+Base for any explosive that generates a cloud. This includes [debilitation](Explosive-Debilitation), chemical, contagious, and colorful.
 
 Supports `blast#scale` as a way to change the size of the cloud. This will always be rounded up to the nearest whole number. This way tiles can be filled properly with the cloud.
 
