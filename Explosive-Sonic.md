@@ -8,6 +8,7 @@ Uses an [legacy threading](thread-large-explosive) mechanic to calculate destruc
 
 Will trigger other explosives if hit by the raytrace.
 
+[Flying Blocks](entity-flying-block) only have a 10% chance of spawning. This is to reduce performance problems caused by generating an entity per block.
 
 ## Configs
 
