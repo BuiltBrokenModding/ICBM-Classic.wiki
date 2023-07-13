@@ -1,0 +1,9 @@
+# Hypersonic
+
+Upgraded version of sonic explosive. Create more damage with an additional shockwave.
+
+
+## History
+
+* Removed in v5+ due to being a slightly larger sonic explosive. That offered nothing unique to gameplay and kept getting confused with hypersonic speed.
+* Called hypersonic as a way to note a larger (aka hyper) version of sonic. With the sonic being related to sound waves.
