@@ -8,6 +8,8 @@ Not fully implemented, some version have included radioactive blocks. However, v
 
 Due to the unfinished state other block types are placed. Some 3rd party mods hook this to add their own radioactive material.
 
+To assist with the gameplay effects. Radiation is simulated using sub-blasts known as rot and mutation. These damage nearby blocks and entities based on their on effects.
+
 ## Logic
 
 Triggers a custom large blast using a yaw-pitch rotation for raytraces. This blast will run on a thread queue. Allowing for several blasts to calculate at the same time on better hardware. While ensuring the main world thread doesn't stall.
