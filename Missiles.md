@@ -4,7 +4,7 @@ Missiles are the main content of ICBM and act as ammo for [launchers](Launchers)
 
 ## Flight Logic
 
-Missiles allow for dynamic flight missions to be created. Currently this is done by the launcher as a fixed list of actions, aka [flight logic](missile/flight-logic). See each launcher for details and customization options.
+Missiles allow for dynamic flight missions to be created. Currently this is done by the launcher as a fixed list of actions, aka [flight logic](missile-flight‐logic). See each launcher for details and customization options.
 
 ## Explosive Missiles
 
