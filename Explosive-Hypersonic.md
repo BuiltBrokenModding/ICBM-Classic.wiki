@@ -1,4 +1,4 @@
-# Hypersonic
+# Hypersonic (legacy content, removed)
 
 Upgraded version of sonic explosive. Create more damage with an additional shockwave.
 
