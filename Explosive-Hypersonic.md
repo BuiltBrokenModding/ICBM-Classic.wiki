@@ -1,6 +1,6 @@
 # Hypersonic (legacy content, removed)
 
-Upgraded version of sonic explosive. Creating more damage with an additional shockwave.
+Upgraded version of [sonic](https://github.com/BuiltBrokenModding/ICBM-Classic/wiki/Explosive-Sonic) explosive. Creating more damage with an additional shockwave.
 
 
 ## History
