@@ -19,4 +19,4 @@ Flight logic system can be thought of as scripts doing dedicated actions. Allowi
 | - | - | - |
 | | Before 4.2.0 | flight logic was hardcode as an enum. Featuring ballistic, cruise, dummy, and rpg. |
 | | Before 4.2.0 | flight logic abstraction was introduced to promote reusability and customization |
-| 5.4.0 | 5/15/2023 | Ballistic flight logic was broken out to Engine Warmup, Move Facing, and Arc logic |
+| 5/15/2023 | 5.4.0 | Ballistic flight logic was broken out to Engine Warmup, Move Facing, and Arc logic |
