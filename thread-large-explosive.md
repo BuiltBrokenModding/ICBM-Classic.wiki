@@ -4,6 +4,10 @@ Legacy threading system that would spawn a new thread for each explosive. Allowi
 
 In recent versions has been replaced by a worker thread pool. Allowing for explosives to queue up and wait to be processed. This solves the thread starvation issue. Creating a more stable experience for larger servers. As well giving more direct control by server owners on thread count. So that bigger physical systems can split load more effectively. 
 
+# Thread: Small Explosive
+
+Works in much the same way but is smaller in scale.
+
 
 ## History
 
