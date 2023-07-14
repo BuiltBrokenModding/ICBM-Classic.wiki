@@ -8,7 +8,7 @@ Not fully implemented, some version have included radioactive blocks. However, v
 
 Due to the unfinished state other block types are placed. Some 3rd party mods hook this to add their own radioactive material.
 
-To assist with the gameplay effects. Radiation is simulated using sub-blasts known as rot and mutation. These damage nearby blocks and entities based on their on effects.
+To assist with the gameplay effects. Radiation is simulated using sub-blasts known as [rot](Blast-Rot) and [mutation](Blast-Mutation). These damage nearby blocks and entities based on their on effects.
 
 ## Logic
 
