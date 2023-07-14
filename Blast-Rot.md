@@ -1,10 +1,12 @@
 # Rot
 
-Custom blast that detects all blocks in a radius. With the radius being driven by the parent blast. Currently no explosive generates this blast on it's own. Instead it is used with blasts such as [nuclear](Explosive-Nuclear).
+Blast that modifies/replaces all blocks in a radius. Simulating a nuclear rot like effect. 
 
-Blast itself works to replace all blocks it detects. With some having a small chance of replacement. While others will always be replaced if blocks needed are registered.
+Currently no explosive generates this blast on it's own. Instead it is used with blasts such as [nuclear](Explosive-Nuclear).
 
 ## Replacements
+
+Blocks are replaced by a given type based on a chance mechanic. This is meant to distribute the effects over a given. Creating a mix of the original and rot replacements.
 
 * radioactive: mod replaceable block used to represent radioactive material. This defaults mycelium if no mod overrides the block.
 * chance: between 0.0 to 1.0, with 1.0 being 100%. Calculations check for random > chance. 
