@@ -10,7 +10,7 @@ Missiles allow for dynamic flight missions to be created. Currently this is done
 
 Original missile type, featuring tiers matching each explosive type. Tiers themselves are visual only and act as a helpful way to organize by power rating.
 
-## S.A.M. Missiles
+## [S.A.M. Missiles](missile-sam)
 
 Version of the missile designed with the purpose to hunt and destroy other missiles. Features an IR sensor with a 30 meter limited range. When fired it will use the same flight logic as a normal missile. Once it has detected a target it will accelerate and detonate to take out missiles in an area.
 
