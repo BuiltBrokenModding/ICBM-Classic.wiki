@@ -8,26 +8,25 @@ Format supported by ICBM for most configs is as followed
 
 Format: `domain:resource`
 
-This will be just the key used to register a block. The domain will be either minecraft, forge, or a mod's id. The id will not always match the mod's name. Neither will the resource always match the block's name. With the resource being either a single word or series of words with separators. Some mods will use `.` or `_` to separate words. See each mod's documentation for a list of blocks or use a tool like NEI/JEI to lookup.
-
 Examples: `minecraft:stone`, `forge:fluid`, `icbmclassic:explosive`
+
+This will be just the key used to register a block. The domain will be either minecraft, forge, or a mod's id. The id will not always match the mod's name. Neither will the resource always match the block's name. With the resource being either a single word or series of words with separators. Some mods will use `.` or `_` to separate words. See each mod's documentation for a list of blocks or use a tool like NEI/JEI to lookup.
 
 ## Metadata 
 
 format: `domain:resource@number`
 
+Examples: `minecraft:stone@0`, `minecraft:leave0@10`, `icbmclassic:explosive@5`
 
-Quick way to get some block state for Minecraft 1.12 and before.
-
-
+Quick way to get some block states for Minecraft 1.12. Not supported in newer version as metadata was removed from the base game. Newer versions view each blockState as a unique block. Exceptions to this where render or location specific properties. Such as rotation, on/off, or random.
 
 ## BlockState
 
 format: `domain:resource[property:value, property*:value*]`
 
-Can't be combined with metadata version. As metadata is a quick lookup for properties. Each property is a unique state of the block. Some blocks may only have a single property such as `facing`. While other blocks may have several depending complexity. Simple looking blocks may actually be far more complex in terms of data. Use tools to detect which properties to use. Not all properties are useful. Such as `facing` only being used for rotation when placed.
-
 Examples: `minecraft:lever[face:wall,facing:north,powered:false]`
+
+Can't be combined with metadata version. As metadata is a quick lookup for properties. Each property is a unique state of the block. Some blocks may only have a single property such as `facing`. While other blocks may have several depending complexity. Simple looking blocks may actually be far more complex in terms of data. Use tools to detect which properties to use. Not all properties are useful. Such as `facing` only being used for rotation when placed.
 
 Rule of thumb: if the property isn't related to a unique item. Then it can be ignored to prevent over unique specifiers.
 
