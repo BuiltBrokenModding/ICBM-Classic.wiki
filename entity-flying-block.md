@@ -2,6 +2,13 @@
 
 Not much different than falling sand in the vanilla game. Flying blocks allow for rendering various blocks as a moving entity. Creating various effects and allowing throwing blocks around by explosives. On impact with the ground, or after a set timer, each entity will convert back into a block.
 
+## Disabled Blocks
+
+| Block | Reason |
+| - | - |
+| dynamictrees:~ | [#420](https://github.com/BuiltBrokenModding/ICBM-Classic/issues/420) Performance issues causes by flying block repeat replication during tree fall mechanic |
+| fluids | lack of render |
+
 ## Known Issues
 
 Due to the nature of Flying Blocks it is possible for any non-vanilla block to cause issues. This will most often happen during rendering. In the event an error happens ICBM will attempt to prevent a game crash. Then change the block rendered and black list the block detected until restart. It is recommended to pay attention to logs and report any errors.
