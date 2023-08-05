@@ -1,6 +1,6 @@
 # Anti-Gravity
 
-Causes blocks to float up as entities before restoring them to block form. Will push entities up as well to simulate an anti-gravity effect.
+Causes blocks to float up as an [Entity Flying Block](Entity-Flying-Block) before restoring them to block form. Will push entities up as well to simulate an anti-gravity effect.
 
 ## Logic
 
