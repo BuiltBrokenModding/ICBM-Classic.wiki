@@ -8,10 +8,10 @@ Due to the nature of Flying Blocks it is possible for any non-vanilla block to c
 
 If the log contains icbm in the first few lines report it to our tracker. If not then report it to the block's mod author. 
 
-| Version | Fixed in | Cause | Notes |
+| Version | Fix | Cause | Notes |
 | --------- | -- | ------------- | ----- |
-| MC1.12.2 v5.3.0 | N/A | [Dynamic Trees](https://www.curseforge.com/minecraft/mc-mods/dynamictrees), [#420: infinite block creation](https://github.com/BuiltBrokenModding/ICBM-Classic/issues/420) | While tree is falling it can get into a state where it keeps placing blocks as ICBM attempts to pick up blocks. Resulting in 100s of flying blocks spawning and eventual performance collapse of the game |
-| MC1.12.2 v5.3.0 | 5.4.x | [Dynamic Trees](https://www.curseforge.com/minecraft/mc-mods/dynamictrees), [#419: render crash of leaves](https://github.com/BuiltBrokenModding/ICBM-Classic/issues/419) | Not causes by ICBM but mitigation for render issues was added in 5.4.x |
+| MC1.12.2 v5.3.0 | 5.4.x, block ban list | [Dynamic Trees](https://www.curseforge.com/minecraft/mc-mods/dynamictrees), [#420: infinite block creation](https://github.com/BuiltBrokenModding/ICBM-Classic/issues/420) | While tree is falling it can get into a state where it keeps placing blocks as ICBM attempts to pick up blocks. Resulting in 100s of flying blocks spawning and eventual performance collapse of the game |
+| MC1.12.2 v5.3.0 | 5.4.x, render mitigation | [Dynamic Trees](https://www.curseforge.com/minecraft/mc-mods/dynamictrees), [#419: render crash of leaves](https://github.com/BuiltBrokenModding/ICBM-Classic/issues/419) | Not causes by ICBM but mitigation for render issues was added in 5.4.x |
 
 ## Config
 
