@@ -22,7 +22,6 @@ File: `icbmclassic/flying_blocks`
 | ban_allow_blocks/ban | true | Sets the list as a ban list for blocks and block states provided |
 | ban_allow_blocks/list | empty | List of block(s) or block state(s) see https://minecraft.fandom.com/wiki/Block_states for how to provide states |
 
-https://minecraft.fandom.com/wiki/Block_states
 
 ## History
 
