@@ -28,7 +28,8 @@ File: `icbmclassic/flying_blocks`
 | --------- | ------------- | ----- |
 | enable | true | set to false to disable the usage in blasts. Doesn't remove existing entities or prevent usage in other mods |
 | ban_allow_blocks/ban | true | Sets the list as a ban list for blocks and block states provided |
-| ban_allow_blocks/list | empty | List of block(s) or block state(s) see https://minecraft.fandom.com/wiki/Block_states for how to provide states |
+| ban_allow_blocks/list | empty | List of block(s) or [block state(s)](config-block-states) |
+
 
 
 ## History
