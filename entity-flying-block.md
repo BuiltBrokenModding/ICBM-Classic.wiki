@@ -2,3 +2,28 @@
 
 Not much different than falling sand in the vanilla game. Flying blocks allow for rendering various blocks as a moving entity. Creating various effects and allowing throwing blocks around by explosives. On impact with the ground, or after a set timer, each entity will convert back into a block.
 
+## Known Issues
+
+Due to the nature of Flying Blocks it is possible for any non-vanilla block to cause issues. This will most often happen during rendering. In the event an error happens ICBM will attempt to prevent a game crash. Then change the block rendered and black list the block detected until restart. It is recommended to pay attention to logs and report any errors.
+
+If the log contains icbm in the first few lines report it to our tracker. If not then report it to the block's mod author. 
+
+| Version | Cause | Notes |
+| --------- | ------------- | ----- |
+| 5.3.0 | Dynamic Trees, render crash of leaves | Not causes by ICBM but mitigation for render issues was added in 5.4.x |
+
+## Config
+
+File: `icbmclassic/flying_blocks`
+
+| File Name | Default Value | Usage |
+| --------- | ------------- | ----- |
+| enable | true | set to false to disable the usage in blasts. Doesn't remove existing entities or prevent usage in other mods |
+| ban_allow_blocks/ban | true | Sets the list as a ban list for blocks and block states provided |
+| ban_allow_blocks/list | empty | List of block(s) or block state(s) see https://minecraft.fandom.com/wiki/Block_states for how to provide states |
+
+https://minecraft.fandom.com/wiki/Block_states
+
+## History
+
+* 5.4.0 - Config added to enable spawning and control support blocks
