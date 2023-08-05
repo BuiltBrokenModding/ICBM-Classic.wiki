@@ -10,7 +10,7 @@ If the log contains icbm in the first few lines report it to our tracker. If not
 
 | Version | Cause | Notes |
 | --------- | ------------- | ----- |
-| 5.3.0 | Dynamic Trees, render crash of leaves | Not causes by ICBM but mitigation for render issues was added in 5.4.x |
+| MC1.12.2 v5.3.0 | Dynamic Trees, render crash of leaves | Not causes by ICBM but mitigation for render issues was added in 5.4.x |
 
 ## Config
 
