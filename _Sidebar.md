@@ -30,6 +30,7 @@
 * [Bomb Carts](BombCarts)
 * [Grenades](Grenades)
 * [Launchers](Launchers)
+* [Radar](Radar)
 * [Missiles](Missiles)
 
 # Blasts
