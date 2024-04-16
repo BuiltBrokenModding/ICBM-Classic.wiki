@@ -109,7 +109,7 @@ Primary configs that are not easily placed in sub config files
 | speed | Speed | Horizontal movement speed limit, don't change unless you known what you are doing |
 | simulation_start_height | Simulation Height | Hight `Y` axis to move missiles from in world to out of world to allow simulating flight without loading chunks. Increase this for mods that change the max `Y` level or to fix problems with space mods. |
 
-Cluster Config: [https://github.com/BuiltBrokenModding/ICBM-Classic/wiki/config-cluster](link)
+Cluster Config: [link](config-cluster)
 
 # Thread - `/icbmclassic/thread`
 
