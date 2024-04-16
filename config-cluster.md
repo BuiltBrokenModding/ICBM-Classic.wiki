@@ -3,7 +3,8 @@
 ## Configs
 
 * `health` of the missile when spawned, only impacts newly created. Missiles spawn before or via other mods will continue to have different values
-* `item_ban_allow` controls supported items for insertion into cluster missile. See (#
+* `item_ban_allow` controls supported items for insertion into cluster missile. See ([Item Ban/Allow Section](#item-ban-allow-list)
+* `item_sizes` controls volume size of items when inserted into cluster missile. See ([Item Sizes Section](#item-sizes)
 
 ## Item Sizes
 
