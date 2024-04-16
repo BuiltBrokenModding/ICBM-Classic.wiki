@@ -8,7 +8,9 @@ Works as a list of string entries containing key to value information. With some
 
 ### Sorting `@sort`
 
-Sorting by default is done by index of entries. This can be overridden by adding `@sort(order,entry)` function to the entry. With highest value going to front of priority. Sorting is contained to same key for the entry. With key being the resource name of the content, ex: 'minecraft:stone'.
+Sorting by default is done by index of entries. This can be overridden by adding `@sort(order,entry)` function to the entry. With lowest value going to front of priority. Sorting is contained to same key for the entry. With key being the resource name of the content, ex: 'minecraft:stone'. 
+
+Can be combined with entries not using `@sort`. Any entry missing the keyboard will go to the end of the list. With order being max_sort + index.
 
 Example: `@sort(3, minecraft:stone=3)`
 
