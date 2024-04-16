@@ -1,8 +1,6 @@
 # Config ItemStack
 
-Similar to [BlockState Config](https://github.com/BuiltBrokenModding/ICBM-Classic/wiki/config-block-states) featuring ItemStacks rather than BlockStates
-
-Format supported by ICBM for most configs is as followed
+[Resource Config](config-resource-list) for Items and ItemStack information.
 
 ## Item
 
