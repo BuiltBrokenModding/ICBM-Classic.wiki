@@ -8,7 +8,7 @@ Radar will scan every 3 ticks (20 ticks per second). The scan area will match de
 
 ### Detection Range
 
-Area in which to detect all entities registered to the radar system. For ICBM this will missiles.
+Area in which to detect all entities registered to the radar system. For ICBM this will be mainly missiles.
 
 ### Alarm Range
 
