@@ -2,10 +2,17 @@
 
 Single block machine that provides a limited range on detecting a subset of entities. Provides controls to set max detection range and an alarm range to consider entities a threat.
 
+## Radar Scan
 
-## Detection Range
+Radar will scan every 3 ticks (20 ticks per second). The scan area will match detection range in a 2D area with y axis being map bounds (0y to 255y).
 
-## Alarm Range
+### Detection Range
+
+Area in which to detect all entities registered to the radar system. For ICBM this will missiles.
+
+### Alarm Range
+
+Area to trigger for incoming threats. Any entity registered to radar system will trigger once in this area. Missiles have special handling to predict possible impact. Allowing for early alarm once missile enters detection range. This may not always be accurate if a missile's flight path is not in a strait line.
 
 ## Anti-Missile Setup
 
