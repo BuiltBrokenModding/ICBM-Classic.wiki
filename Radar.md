@@ -8,7 +8,7 @@ Radar will scan every 3 ticks (20 ticks per second). The scan area will match de
 
 ### Detection Range
 
-Area in which to detect all entities registered to the radar system. For ICBM this will be mainly missiles.
+Area in which to detect all entities registered to the radar system. For ICBM this will be mainly missiles. It is up to other mods to register with the radar system for detection. Including if vanilla mobs are allowed as radar targets.
 
 ### Alarm Range
 
