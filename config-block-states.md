@@ -34,13 +34,13 @@ Rule of thumb: if the property isn't related to a unique item. Then it can be ig
 
 ## Replacements
 
-format: `input | output` or `input | output | chance/condition`
+format: `input=output` or `input=output,chance/condition`
 
-example: `minecraft:stone@0 | minecraft:cobblestone`
+example: `minecraft:stone@0=minecraft:cobblestone`
 
-Follows the same general options for block/blockState. Only using a `|` to split the input from the output. Not all configs will support chance or conditionals. See each mechanic or feature documentation to better understand what is supported.
+Follows the same general options for block/blockState. Only using a `=` to split the input from the output. Not all configs will support chance or conditionals. See each mechanic or feature documentation to better understand what is supported.
 
-replacements do not chain, so if you have water -> ice and then ice -> stone. The result will only use the first entry found. This is to prevent additional complexity in the code and side effects. Most replacement systems are meant to allow for fixes and not meant to be a customization mechanic.
+replacements do not chain, so if you have water -> ice and then ice -> stone. The result will only use the first entry found. This is currently to reduce chance of loops and complexity in the code base. Future systems may allow this for advanced functionality. Such as map data systems using properties like heat, radioactive material, or in-world crafting 
 
 ---
 
