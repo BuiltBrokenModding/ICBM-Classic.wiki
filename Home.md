@@ -2,7 +2,7 @@ Welcome to the ICBM wiki!
 
 ## About
 
-Interconnected Block Missiles (ICBM), is a minecraft mod heavily themed on modular missiles and dynamic interconnected supporting blocks. Much of the content is heavily inspired by cold war era theme. However, the heart of the mod is fantasy pvp driven.
+Interconnected Block Missiles (ICBM), is a minecraft mod heavily [themed](Design-Theme) on modular missiles and dynamic interconnected supporting blocks. Much of the content is heavily inspired by cold war era theme. However, the heart of the mod is fantasy pvp driven.
 
 ## Requirements
 
