@@ -32,6 +32,15 @@ Even though the main theme will be PvP BBM's themes should also be considered. T
 * * Simple visuals
 * * Bright simple colors
 * * cold war era technology
+* Modularity (lego building)
+* * Simple reusable components
+* * * explosion logic -> actions
+* * * flight path -> flight logic -> actions
+* * * launcher logic -> actions
+* * Separation of concerns
+* * * Launcher -> missile holder
+* * * Controller -> firing solutions
+* * * missile -> movement -> action(trigger, impact)
 
 ## Considerations in design:
 * Simple doesn't mean lack of complexity
