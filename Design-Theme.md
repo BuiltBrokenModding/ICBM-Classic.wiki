@@ -41,6 +41,11 @@ Even though the main theme will be PvP BBM's themes should also be considered. T
 * * * Launcher -> missile holder
 * * * Controller -> firing solutions
 * * * missile -> movement -> action(trigger, impact)
+* Customization
+* * Configs
+* * missile in game customization and modifications
+* * flight path programmability
+* * explosive in game customizations and modifications
 
 ## Considerations in design:
 * Simple doesn't mean lack of complexity
