@@ -48,12 +48,25 @@ Even though the main theme will be PvP BBM's themes should also be considered. T
 * * explosive in game customizations and modifications
 
 ## Considerations in design:
-* Simple doesn't mean lack of complexity
-* * We still want to offer as much flexiblity and gameplay diversity as possible
-* * Complex paths offering rewarded gameplay should exist
-* * All paths should still contain something basic with advanced paths rewarding skilled players
-* Hidden features
-* * Advanced features should be partially hidden behind knowledge of the mod/game
+* Simplicity vs complexity
+* * Goal: mechanics that are accessible by the majority of users. While allowing more advanced individuals opportunities to be creative.
+* * Must contain mechanics with high accessibility and low cognitive complexity
+* * * UIs must contain only minimal critical information
+* * * UIs should provide less critical information on sub-menus within 3 clicks (block -> sub-menu -> action/info)
+* * * UIs must be usable without text, but still provide strong tooltips
+* * * UIs must leveraging commonly understood distinct icons with good accessibility
+* * * UIs must not use coloring as a key indicator, but may optionally provide it for quick reference
+* * Must provide in-game access and understanding of mechanics
+* * * Items/Blocks/Content must provide informative tooltips
+* * * UIs must provide information on usage
+* * * Mechanics should not be explained in books or 3rd party UI guide tools
+* * * Mechanics should be intuitive; but provide optional grunt level instructional information (joke for graugger)
+* * Should provide diversity and flexibility of gameplay
+* * * Mechanics should be shared between content (Ex: Radio, Radar, Heat)
+* * * Mechanics should combine
+* * * Mechanics should follow similar rules (Ex: `range` has one meaning and is the same on all content)
+* * Should allow combining simple mechanics into more advanced mechanics
+* * Should reward players for creativity and combination of mechanics
 * Tiering
 * * Must never act as a gate 
 * * Must never contain artificial slowdowns or difficulty
