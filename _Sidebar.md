@@ -1,3 +1,8 @@
+# Help
+
+* [Configs](Configs)
+* [Support](ICBM-Support)
+
 # Explosives
 
 * [Condensed](Explosive-Condensed)
