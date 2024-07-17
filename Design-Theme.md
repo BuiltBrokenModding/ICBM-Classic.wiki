@@ -62,8 +62,11 @@ Even though the main theme will be PvP BBM's themes should also be considered. T
 * * * Mechanics should not be explained in books or 3rd party UI guide tools
 * * * Mechanics should be intuitive; but provide optional grunt level instructional information (joke for graugger)
 * * Should provide diversity and flexibility of gameplay
-* * * Mechanics should be shared between content (Ex: Radio, Radar, Heat)
-* * * Mechanics should combine
+* * * Mechanics should be shared between content
+* * * * All blocks should support radio system
+* * * * All entities should support radar system
+* * * * All blocks should interconnect
+* * * Mechanics should combine (Ex: radar + launcher = SAM, parachute + missile = cargo drops, parachute + ex = delayed impact)
 * * * Mechanics should follow similar rules (Ex: `range` has one meaning and is the same on all content)
 * * Should allow combining simple mechanics into more advanced mechanics
 * * Should reward players for creativity and combination of mechanics
@@ -72,3 +75,8 @@ Even though the main theme will be PvP BBM's themes should also be considered. T
 * * Must never contain artificial slowdowns or difficulty
 * * Should work as difficulty hint ++complex and/or ++resources
 * * May be visually represented, but is not recommended in game
+* No duplication
+* * Must provide unique content
+* * * Example 1: MC1.6.4 Sonic vs Hypersonic; both being same blast with different sizes
+* * * Example 2: MC1.12-v6.x.x Cluster vs shrapnel & fragmentation; Cluster can be customized to produce the same effect. Likely a sign they need combined into a more generic blast type with customization options.
+* * Must provide distinct mechanics; two fire themed blasts would result in one being pointless or underused
