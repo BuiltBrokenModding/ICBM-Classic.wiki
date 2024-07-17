@@ -55,6 +55,7 @@ Even though the main theme will be PvP BBM's themes should also be considered. T
 * Hidden features
 * * Advanced features should be partially hidden behind knowledge of the mod/game
 * Tiering
-* * Progression should be built up in levels
-* * Tiering shouldn't be gated by the previous level
-* * Tiering should be driven by resource usage and complexity
+* * Must never act as a gate 
+* * Must never contain artificial slowdowns or difficulty
+* * Should work as difficulty hint ++complex and/or ++resources
+* * May be visually represented, but is not recommended in game
