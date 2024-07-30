@@ -28,19 +28,7 @@ For the default this is 524_000 blocks give or take any rounding of distance. Th
 | entityDamageMultiplier | 1000 | Multiplier to apply to scale before damaging entities. Reduces by distance^2 |
 | useRotBlast | true | Enables rot sub-blast |
 | useMutationBlast | true | Enables mutation sub-blast |
-| radioactive_replacements | | List of block replacements to override defaults |
-
-## Default Block Replacements
-
-| Target | Replacement | Chance |
-| ------ | ----------- | ------ |
-| minecraft:stone | icbmclassic:radioactive@1 | 0.2 |
-| minecraft:dirt | icbmclassic:radioactive@0 | 0.2 | 
-| minecraft:farmland | icbmclassic:radioactive@0 | 0.2 | 
-| minecraft:grass_path | icbmclassic:radioactive@0 | 0.2 | 
-| minecraft:grass | icbmclassic:radioactive@0 | 0.2 | 
-| minecraft:mycelium | icbmclassic:radioactive@0 | 0.2 | 
-| material leaves,plants,vine | air | 1 | 
+| radioactive_replacements | | List of block replacements to override defaults used by rot blast |
 
 ## History
 
