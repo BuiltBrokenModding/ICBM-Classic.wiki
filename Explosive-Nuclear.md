@@ -4,9 +4,7 @@ Atomic weapon able to destroy a decent size area. Covering easily a 100x100 size
 
 ## Radiation
 
-Not fully implemented, some version have included radioactive blocks. However, version for 1.12 depend on an unfinished feature of Atomic Science. In which radioactive data can be stored per tile. Allowing for any block to be contaminated and for material to spread.
-
-Due to the unfinished state other block types are placed. Some 3rd party mods hook this to add their own radioactive material.
+Not fully implemented, radioactive blocks are provided as a short term solutuion. Applying various potion effects and damage based on the version. Future versions will Atomic Science's radiation system. In which radioactive data can be stored per tile. Allowing for any block to be contaminated and for material to spread.
 
 To assist with the gameplay effects. Radiation is simulated using sub-blasts known as [rot](Blast-Rot) and [mutation](Blast-Mutation). These damage nearby blocks and entities based on their on effects.
 
@@ -30,6 +28,7 @@ For the default this is 524_000 blocks give or take any rounding of distance. Th
 | entityDamageMultiplier | 1000 | Multiplier to apply to scale before damaging entities. Reduces by distance^2 |
 | useRotBlast | true | Enables rot sub-blast |
 | useMutationBlast | true | Enables mutation sub-blast |
+| radioactive_replacements | | List of block replacements to override defaults |
 
 ## History
 
