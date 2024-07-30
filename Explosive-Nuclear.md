@@ -30,7 +30,19 @@ For the default this is 524_000 blocks give or take any rounding of distance. Th
 | useMutationBlast | true | Enables mutation sub-blast |
 | radioactive_replacements | | List of block replacements to override defaults |
 
+## Default Block Replacements
+
+| Target | Replacement | Chance |
+| ------ | ----------- | ------ |
+| minecraft:stone | icbmclassic:radioactive@1 | 0.2 |
+| minecraft:dirt | icbmclassic:radioactive@0 | 0.2 | 
+| minecraft:farmland | icbmclassic:radioactive@0 | 0.2 | 
+| minecraft:grass_path | icbmclassic:radioactive@0 | 0.2 | 
+| minecraft:grass | icbmclassic:radioactive@0 | 0.2 | 
+| minecraft:mycelium | icbmclassic:radioactive@0 | 0.2 | 
+| material leaves,plants,vine | air | 1 | 
+
 ## History
 
-* Added as a non-radioactive nuke
-* Radioactive blocks were removed due to performance and gameplay issues
+* v6 - radioactive blocks were restored for near term.
+* pre v6 - Radioactive blocks were removed due to performance and gameplay issues
