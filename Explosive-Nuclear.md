@@ -28,7 +28,7 @@ For the default this is 524_000 blocks give or take any rounding of distance. Th
 | entityDamageMultiplier | 1000 | Multiplier to apply to scale before damaging entities. Reduces by distance^2 |
 | useRotBlast | true | Enables rot sub-blast |
 | useMutationBlast | true | Enables mutation sub-blast |
-| radioactive_replacements | | List of block replacements to override defaults used by rot blast |
+| radioactive_replacements | | List of block replacements to override defaults used by [rot blast](Blast-Rot) |
 
 ## History
 
