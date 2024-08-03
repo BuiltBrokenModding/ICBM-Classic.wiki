@@ -6,7 +6,7 @@ Interconnected Block Missiles (ICBM), is a minecraft mod heavily [themed](Design
 
 ## Requirements
 
-The mods expects packs to include other technology focused mods to be included. Specifically mods to provide crafting resources and power in the form of Forge Energy (FE). Most of our designs and testing leverage Mekanism for this purpose. Other mods may require customization of recipes. Lack of power will require configuration changes and potentially addons for better intergration. It is left to modpack developers and server owners to bridge this gap.
+The mods expects packs to include other technology focused mods. Specifically mods to provide crafting resources and power in the form of Forge Energy (FE). Most of our designs and testing leverage Mekanism for this purpose. Other mods may require customization of recipes. Lack of power will require configuration changes and potentially addons for better intergration. It is left to modpack developers and server owners to bridge this gap.
 
 ## Content
 
