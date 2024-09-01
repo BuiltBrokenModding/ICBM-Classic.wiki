@@ -61,6 +61,32 @@ Additional connector blocks are provided for decorative and build creativity. Su
 
 ### Controller
 
+Controller is the brain of the launcher system. Being responsible for storing target information, relaying data commands, connecting to radio systems, and generating a firing solution. The most basic version of this is Launcher Screen.
+
+![image](https://github.com/user-attachments/assets/39b34344-c089-41a9-bb82-ea70581a9195)
+
+Launcher Screen is also the main way to interface with the system.
+
+![image](https://github.com/user-attachments/assets/f829cf9a-78d2-4966-9b0c-4dc20c717bf5)
+
+Allowing for manual input of target position, recharge of the system via battery, and firing using the large button.
+
 ### Full setup
+
+***
+
+## Using the launcher
+
+First ensure your launcher is in a safe location, has a clear path for the missile to fly, and is a good distance from possible targets. Launcher does have basic safety checks and range limitations. Beyond this you can fire a launcher manually using the button in the UI or using a radio signal.
+
+Most common way to use a launcher setup is with the Laser Designator. 
+
+![image](https://github.com/user-attachments/assets/2f3d3093-7ac5-43e9-a478-54134484faf9)
+
+This will feed the target position to the launcher and trigger a launch via radio signal. Though does require linking to the same frequency as the controller. To do this interact (right click) the controller.
+
+To use the designator simply aim at the target, stand a safe distance away, and interact (right click). You should get a message in chat confirming the launch or indicating any error. 
+
+Other less common solution involve remote detonator. This requires manually setting the target position in the launcher. As well linking in the same way as the designator. Main advantage to this tool is pre-aimed launchers all sharing the same frequency. While each maintains a different target and firing solution.
 
 ## Advanced Setups
