@@ -49,6 +49,16 @@ Supports placement on all 6 sides of a block. Allowing for wild setup for any cr
 
 ### Connector
 
+In simple terms connectors are decorative versions of pipes and wires featured in other mods. Only they provide access to all blocks in a launcher system. Including anything those blocks may require such as power, inventory, fluids, and data.
+
+Most common connector block you will be using is the Launcher Connector. It is a full sized block with no special collision rules. Its render is also left simple to avoid performance hits and vanish when hidden behind walls. Allowing builders to focus on the missiles and any command center they may desire to create. 
+
+![connector block being shown on its own. As well used in a setup to provide a launcher with inventory and power.](https://github.com/user-attachments/assets/1ab5bb78-619b-46ac-a184-95bf5140efd6)
+
+Additional connector blocks are provided for decorative and build creativity. Such as launcher frames. Which act the same as connector but with a decorative visual.
+
+![image](https://github.com/user-attachments/assets/2cc3530d-b2cf-44dd-9a9f-8e09aeed3073)
+
 ### Controller
 
 ### Full setup
