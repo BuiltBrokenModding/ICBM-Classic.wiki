@@ -13,6 +13,8 @@ However manual install can still be done. For those new to this it is recommend 
 6) (optional) Download a supporting mod such as JEI for recipe help
 7) Place ICBM and other mods into your minecraft install's `mods` folder.
 
+***
+
 # Launcher setup
 
 Before starting make sure you have a supporting mod for power and crafting. ICBM team recommends [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism) and has tuned some of our recipes to match. If you are not use to mekanism we recommend their tutorials first. https://wiki.aidancbrady.com/wiki/Main_Page
@@ -21,13 +23,29 @@ As for launcher setup it is important to understand the launcher isn't a single 
 
 Rest of the tutorial will show you how to setup and fire a missile. Recipes will not be shown as mods like JEI can provide this insight.
 
-## Basic Blocks
 
-Basic blocks used to make a launch system are launch pad, connector, and controller. With supporting blocks as desired such as power generation, wires, inventory pipes/hoppers, and decorations.
+## Basics
+
+[Launchers](https://github.com/BuiltBrokenModding/ICBM-Classic/wiki/Launchers) are comprised of 3 main blocks [launch pad](https://github.com/BuiltBrokenModding/ICBM-Classic/wiki/Launcher-Pad), connector, and controller. With the pad acting as the storage and firing point. Connector a way to supply power, data, and resources. Controller as the firing solution planner and trigger.
+
+Additionally some supporting blocks may be required depending on your modpack. Primarily power is needed unless disabled in the config. This is often supplied via wires or direct connection of a generator block. For purpose of this tutorial we will use Mekanism power cables. 
+
+Optionally resource pipes or hoppers can be used to feed reloads. For this we will use hoppers but recommend a more performance friendly solution.
 
 ### Launch Pad
 
-Also called Launcher Base. This is the simplest way to store a missile
+Often called Launcher Base, this is the simplest way to store a missile for firing. Functionality of the block is strait forward. It is full block with no special collision rules. Allowing for placement on any surface or embedded into the ground. 
+
+![launcher pad demo in a concrete launch area. With an example of a missile loaded and others in different placements](https://github.com/user-attachments/assets/83f6d4dd-93fd-4632-8084-23269fed50e1)
+
+The side with an opening allows for insertion of a missile. Either via interactive click or automation such as pipes/hoppers.
+
+![launcher with hopper and mekanism creative bin. Showing automation potential.](https://github.com/user-attachments/assets/ca1451fd-2f3e-479e-a36d-da26f4db2a37)
+
+Supports placement on all 6 sides of a block. Allowing for wild setup for any creative build.
+
+![Six Launchers all on different sides of the same block](https://github.com/user-attachments/assets/d09b7f40-83e3-4372-83e6-ceda4d3b3a24)
+
 
 ### Connector
 
