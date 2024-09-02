@@ -73,6 +73,16 @@ Allowing for manual input of target position, recharge of the system via battery
 
 ### Full setup
 
+There are 1000s of possible solutions to setting up a launcher. A very common classic setup involves a launch pad, remote link to controller (often in a bunker), power connection, and missile storage. Usually these would be spread over a base and shared with dozens of silos hidden underground. 
+
+![image](https://github.com/user-attachments/assets/f6a2cdf7-f550-4648-8855-8170f9be30c2)
+
+For those that desire compact designs you can move everything together. As the only requirement is all blocks be connected.
+
+![image](https://github.com/user-attachments/assets/ab547a8d-c1b0-4d17-b205-3038a144ff2f)
+
+
+
 ***
 
 ## Using the launcher
