@@ -104,3 +104,22 @@ To use the designator simply aim at the target, stand a safe distance away, and 
 Other less common solution involve remote detonator. This requires manually setting the target position in the launcher. As well linking in the same way as the designator. Main advantage to this tool is pre-aimed launchers all sharing the same frequency. While each maintains a different target and firing solution.
 
 ## Advanced Setups
+
+One of the best features of the launcher system is the option for complex setups. First of this is multiple launch pad support.
+
+![image](https://github.com/user-attachments/assets/31f7348a-f185-425c-8fd6-925c22add422)
+
+Each launcher setup is a data connected network. Allowing for commands to be sent to groups or all launchers connected to a screen. This also means any number of screens can also be connected. As well other mods that supply their own controllers. Such as our addon for computer craft.
+
+As well launchers do not need to be directly next to each other. Can be more creatively positioned for better visuals. 
+
+![image](https://github.com/user-attachments/assets/d225c88c-43c9-49ff-a1f7-0fa2e7f6404d)
+
+Though considerations need to be given to the setups. Separating launchers will increase distance traveled and accuracy calculations of each. More missiles fired will also impact the accuracy of the entire group. It is best to fire one missile at a time and for short distances to ensure target hit. 
+
+Beyond this missiles can collide in the air. So highly dense setups will need launch offsets to avoid collisions. This can be done in the launch pad's UI.
+
+![image](https://github.com/user-attachments/assets/05aec53f-be20-434b-8553-004058707bd3)
+
+Firing delay is in game ticks (20 ticks per second). Few tick delay can make a large difference to avoid collision. Also setting lock height (blocks/meters) can reduce how likely missiles are to collide. Adjusting setup may be required and it is recommend to test your setup with smoke missiles to avoid damage.
+
