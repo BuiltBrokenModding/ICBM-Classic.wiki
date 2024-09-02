@@ -30,7 +30,7 @@ Rest of the tutorial will show you how to setup and fire a missile. Recipes will
 
 Additionally some supporting blocks may be required depending on your modpack. Primarily power is needed unless disabled in the config. This is often supplied via wires or direct connection of a generator block. For purpose of this tutorial we will use Mekanism power cables. 
 
-Optionally resource pipes or hoppers can be used to feed reloads. For this we will use hoppers but recommend a more performance friendly solution.
+Optionally resource pipes or hoppers can be used to feed reloads. For this tutorial we will use hoppers but it is recommend to use a more performance friendly solution.
 
 ### Launch Pad
 
