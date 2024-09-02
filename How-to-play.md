@@ -81,7 +81,11 @@ For those that desire compact designs you can move everything together. As the o
 
 ![image](https://github.com/user-attachments/assets/ab547a8d-c1b0-4d17-b205-3038a144ff2f)
 
+Silos are also supported and even recommended.
 
+![image](https://github.com/user-attachments/assets/40813720-ba07-4d76-a130-2b9452a61379)
+
+For those with creative spirit doors (not shown here) and other mechanics can easily be created. For those willing to go the extra mile there are endless ways to setup launchers.
 
 ***
 
