@@ -1,6 +1,6 @@
 # Help
 
-* [How to play](/wiki/How-to-play)
+* [How to play](How-to-play)
 * [Configs](Configs)
 * [Support](ICBM-Support)
 
