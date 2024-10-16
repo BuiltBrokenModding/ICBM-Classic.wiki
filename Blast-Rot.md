@@ -8,6 +8,8 @@ Currently no explosive generates this blast on it's own. Instead it is used with
 
 Rot blast will use a replacement config to apply edits to the world via a chance mechanic. By default it will replace stone and dirt with radioactive versions. Then remove all plant matter nearby. Mods/Modpacks can actively expand this list to meet their own needs.
 
+Chance: `random(0 to 1, inclusive, uniform distribution) <= chance` with 1 being always and 0 being never
+
 | Target | Replacement | Chance |
 | ------ | ----------- | ------ |
 | minecraft:stone | icbmclassic:radioactive@1 | 0.2 |
