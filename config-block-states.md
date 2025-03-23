@@ -1,4 +1,8 @@
-# Config BlockState
+# Info
+
+Block State config system allows blasts to be adjusted via config. In many cases this may involve changing which blocks are allowed to be destroyed, changed, mutated, or otherwise impacted. Not all blast support this system but those that do should be documented.
+
+## BlockState
 
 A block state is each unique block and property combination in minecraft. Stone for example may be `minecraft:stone` but have a unique state of `minecraft:stone@0` and `minecraft:stone@1` for different types.
 
