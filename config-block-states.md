@@ -42,6 +42,28 @@ Follows the same general options for block/blockState. Only using a `=` to split
 
 replacements do not chain, so if you have water -> ice and then ice -> stone. The result will only use the first entry found. This is currently to reduce chance of loops and complexity in the code base. Future systems may allow this for advanced functionality. Such as map data systems using properties like heat, radioactive material, or in-world crafting 
 
+### Chance
+
+Supported by: EMP and Mutation (nuclear) blast
+
+format: `@chance(value)` with value being between 0.0 and 1.0 floating
+
+example: `minecraft:dirt=minecraft:stone;@chance(0.5);` 0.5 being 50%
+
+Chance for replacement to trigger
+
+### NBT Replacements
+
+Supported by: EMP and Mutation (nuclear) blast
+
+format: `@nbt({"field":"value"})`
+
+example: `minecraft:dirt=minecraft:stone;@nbt({"energy":0})`
+
+Allows editing a tiles NBT via merge overriding. Can be combined with `~` to maintain the blocks state but replace only the NBT value. Example: `power:machine:~;@nbt({"energy":0}`
+
+It is important to understand this does allow storing anything on a tile. Meaning tools are required to check for the correct field, type, and that it is merging as expected. Failure to do so can cause a mod to crash unexpectedly. As this isn't a recommend method by other modders. Only exists to allow work arounds for lack of API features in target blocks.
+
 ---
 
 Dev Docs: https://forge.gemwire.uk/wiki/BlockStates
