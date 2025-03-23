@@ -8,16 +8,21 @@ Will detect blocks using the FE API and drain as much power as possible.
 
 Tiles, entities, and items supporting the API can trigger other actions. Such as missiles falling out of the sky, electronics being disabled, or blocks exploding. It is up to each individual mod and content entry to decide how this works.
 
+## Replacements
+
+Supports block [replacement system](https://github.com/BuiltBrokenModding/ICBM-Classic/wiki/config-block-states) allowing for destruction of environment and draining of machines. 
+
 ## Content Interactions
 
-Interaction is limited by what mods are willing to support. ICBM has the policy to not implement support for other mods directly. Instead support has to be implemented in each mod or via an interaction addon. 
+Interaction is limited by what mods are willing to support. ICBM has the policy to not implement support for other mod's APIs directly. Instead support has to be implemented in each mod or via an interaction addon. 
 
 | Content | Interaction |
 | - | - |
 | Missile | Kills flight system causing gravity to take over |
 | Creeper | Charges in the same way lighting does |
 | Explosives | Kills fuse trigger electronics |
-| Energy Devices | Attempts to set energy to zero using UniversalEnergy system. Limit support exists by default. |
+| Forge Energy | Will attempt to drain mods supporting Forge Energy when possible but is very limited due to Forge's API |
+| Mekanism | Replacement system NBT editing of energy |
 
 ## Config
 
