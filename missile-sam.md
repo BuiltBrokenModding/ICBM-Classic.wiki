@@ -12,6 +12,14 @@ SAM system in ICBM is rather weak at the moment. Requiring care in planning to e
 
 To get the most of the missile setup a cruise launcher aimed in a direction of attack. Then link the launcher to a radar detecting in front of the cruise launcher. This will reduce the delay and allow aiming the missile to improve chances. Combining with computer craft like mods can allow for updating this aim in real time.
 
+## Config
+
+Shares configs with other missiles for base speed and health
+
+| Name | Path | Use |
+| - | - | - |
+| Target Range | icbmclassic/missile.same_missile.target_range | Range in meters to target other missiles |
+
 ## History
 
 - Use to be called Anti-Missile Missile or AB Missile for short
